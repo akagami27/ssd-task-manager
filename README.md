@@ -116,13 +116,17 @@ composer install
 ### 4️⃣ Environment Configuration
 
 copy .env.example .env
+
 php artisan key:generate
 
 Update database credentials in .env:
 
 DB_DATABASE=task_manager
+
 DB_USERNAME=root
+
 DB_PASSWORD=
+
 
 ---
 
