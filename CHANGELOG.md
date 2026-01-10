@@ -1,6 +1,38 @@
 # Release Notes
 
-## [Unreleased](https://github.com/laravel/laravel/compare/v10.3.2...10.x)
+## [Unreleased](https://github.com/laravel/laravel/compare/v1.0.0...main)
+
+## [v1.0.0](https://github.com/laravel/laravel/compare/v10.3.2...v1.0.0) - 2026-01-10
+
+### v1.0.0 – Initial Secure Release
+
+This release represents the first stable version of the Secure Task Manager application developed for the IKB21503 Secure Software Development course.
+
+#### ✅ Core Features
+
+- Secure user registration and authentication
+- Role-Based Access Control (Admin & Normal User)
+- Secure task management (Create, Read, Update, Delete)
+- Admin dashboard for monitoring users and tasks
+- Audit logging for login attempts and administrative actions
+
+#### 🔐 Security Enhancements
+
+- OWASP Top 10 and OWASP ASVS aligned implementation
+- Injection-free database access using Laravel Eloquent ORM
+- Server-side input validation
+- CSRF protection enabled on all forms
+- Secure session handling and authentication
+- Password hashing using Laravel’s built-in mechanisms
+- Output escaping to prevent XSS attacks
+- Secure configuration using environment variables (.env)
+- Debug mode disabled for production readiness
+
+#### 📦 Deployment Readiness
+
+- .env.example included (no secrets committed)
+- README documentation completed
+- Laravel standard project structure followed
 
 ## [v10.3.2](https://github.com/laravel/laravel/compare/v10.3.1...v10.3.2) - 2024-01-04
 
