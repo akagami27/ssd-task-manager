@@ -63,23 +63,38 @@ The following security controls are implemented:
 ## 📁 Repository Structure
 
 .github/
-app/
-bootstrap/
-config/
-database/
-public/
-resources/
-routes/
-storage/
-tests/
-.env.example
-README.md
-composer.json
-composer.lock
-package.json
-phpunit.xml
-vite.config.js
 
+app/
+
+bootstrap/
+
+config/
+
+database/
+
+public/
+
+resources/
+
+routes/
+
+storage/
+
+tests/
+
+.env.example
+
+README.md
+
+composer.json
+
+composer.lock
+
+package.json
+
+phpunit.xml
+
+vite.config.js
 
 ---
 
